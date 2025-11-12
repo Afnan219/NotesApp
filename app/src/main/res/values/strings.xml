@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Notes App</string>
+
+    <string name="title_main">My Notes</string>
+    <string name="menu_add_note">Add Note</string>
+    <string name="menu_delete_note">Delete Note</string>
+    <string name="storage_mode_label">Storage: </string>
+    <string name="storage_sharedprefs">SharedPrefs</string>
+    <string name="storage_files">InternalFiles</string>
+    <string name="toggle_storage">Use Internal Files</string>
+    <string name="no_notes">No notes found</string>
+    <string name="storage_switched">Storage switched</string>
+
+    <string name="title_add">Add Note</string>
+    <string name="label_name">Note name</string>
+    <string name="label_content">Note content</string>
+    <string name="btn_save">Save</string>
+
+    <string name="title_delete">Delete Note</string>
+    <string name="btn_delete">Delete Selected</string>
+    <string name="select_note_delete">Select a note to delete</string>
+
+    <string name="err_empty_name">Please enter a note name</string>
+    <string name="err_empty_content">Please enter note content</string>
+    <string name="toast_saved">Note saved</string>
+    <string name="toast_deleted">Note deleted</string>
+    <string name="toast_no_selection">No note selected</string>
+
+    <string name="made_by">made by Md Afnan Alvee Joy</string>
+</resources>
